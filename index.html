@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Test Page</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    button {
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>HTML Test Page</h1>
+  <p>This is a sample paragraph with <strong>bold</strong> and <em>italic</em> text.</p>
+
+  <h2>Sample List</h2>
+  <ul>
+    <li>First test item</li>
+    <li>Second test item</li>
+    <li><a href="https://example.com" target="_blank">External test link</a></li>
+  </ul>
+
+  <h2>Interactive Test</h2>
+  <button id="testBtn">Click Me</button>
+  <p id="output">Waiting for click...</p>
+
+  <script>
+    document.getElementById('testBtn').addEventListener('click', () => {
+      document.getElementById('output').textContent = 'Button clicked! JavaScript is working.';
+    });
+  </script>
+
+</body>
+</html>
