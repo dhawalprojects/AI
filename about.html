@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Sample Test Page</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      color: #333;
+    }
+    header {
+      border-bottom: 2px solid #eee;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #0066cc;
+    }
+    nav a[aria-current="page"] {
+      font-weight: bold;
+      color: #000;
+    }
+    .card {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    button {
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0052a3;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #666;
+      border-top: 1px solid #eee;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Acme Corp</h1>
+    <nav aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="mission">
+      <h2>About Us</h2>
+      <p>Welcome to the sample <strong>About</strong> page. We build reliable software solutions and test web applications.</p>
+      
+      <div class="card">
+        <h3>Our Core Values</h3>
+        <ul>
+          <li>Simplicity in design</li>
+          <li>Accessibility for all users</li>
+          <li>Clean, maintainable code</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="team">
+      <h2>Leadership Team</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Department</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jane Doe</td>
+            <td>Chief Executive Officer</td>
+            <td>Executive</td>
+          </tr>
+          <tr>
+            <td>John Smith</td>
+            <td>Lead Engineer</td>
+            <td>Engineering</td>
+          </tr>
+          <tr>
+            <td>Alex Rivera</td>
+            <td>QA Director</td>
+            <td>Testing</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="interactive-test" style="margin-top: 20px;">
+      <h2>DOM Interaction Test</h2>
+      <p id="status-text">Status: Waiting for user action.</p>
+      <button id="test-btn" type="button">Verify Page</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Acme Corp. For testing purposes only.</p>
+  </footer>
+
+  <script>
+    document.getElementById('test-btn').addEventListener('click', function () {
+      const status = document.getElementById('status-text');
+      status.textContent = 'Status: Page verified successfully!';
+      status.style.color = 'green';
+    });
+  </script>
+
+</body>
+</html>
