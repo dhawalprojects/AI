@@ -1,5 +1,5 @@
-# LAB 8: Implementation and Application of Differential Privacy
-# Mechanism for Aggregate Queries
+# LAB 8: Implementation and Application of Differential Privacy Mechanisms
+# to Aggregate Queries
 #
 # Beginner-friendly Google Colab / Python program
 # Dataset: Generated automatically (no CSV upload required)

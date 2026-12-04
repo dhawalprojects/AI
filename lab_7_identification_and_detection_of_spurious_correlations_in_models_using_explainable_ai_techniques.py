@@ -1,5 +1,5 @@
-# LAB 7: Identification and Detection of Spurious Correlations
-# Using Explainable AI (SHAP)
+# LAB 7: Identification and Detection of Spurious Correlations in Models
+# Using Explainable AI Techniques
 #
 # Beginner-friendly Google Colab / Python program.
 # Dataset is generated automatically; no CSV upload is required.
